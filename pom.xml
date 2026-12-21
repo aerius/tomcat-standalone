@@ -58,7 +58,7 @@
   </scm>
 
   <properties>
-    <tomcat.version>9.0.121</tomcat.version>
+    <tomcat.version>9.0.124</tomcat.version>
   </properties>
 
   <repositories>
